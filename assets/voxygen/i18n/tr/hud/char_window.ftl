@@ -7,3 +7,4 @@ character_window-character_stats =
     İrade gücü
 
     Koruma
+    Koruma

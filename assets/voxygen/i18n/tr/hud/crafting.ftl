@@ -1,4 +1,3 @@
-
 sprite-grass-grass_long_5 = Uzun Ot
     .desc = Bir ork burnundan bile daha yeşil.
 
@@ -383,3 +382,8 @@ object-consumable-gelid_gel = Dondurucu Jel
 
 object-consumable-levin_dust = Şimşek Tozu
     .desc = Doğal manyetik yük taşıyan, karıncalanma hissi veren bir toz.
+
+hud-crafting = Üretim
+hud-crafting-recipes = Tarifler
+hud-crafting-ingredients = Malzemeler:
+hud-crafting-craft = Üret

@@ -1,5 +1,5 @@
-hud-bag-inventory = { $playername } Adlı Oyuncunun Envanteri
-hud-bag-stats_title = { $playername } Adlı Oyuncunun İstatistikleri
+hud-bag-inventory = { $playername } Oyuncusunun Envanteri
+hud-bag-stats_title = { $playername } Oyuncusunun İstatistikleri
 hud-bag-gear-tab = Teçhizat
 hud-bag-ingredients-tab = Malzemeler
 hud-bag-quest-items-tab = Görev Eşyaları
