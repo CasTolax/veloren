@@ -1,4 +1,4 @@
-## Hata ayıklama yetenekleri
+
 common-abilities-debug-possess = Ele Geçiren Ok
     .desc = Zehirli bir ok fırlatır. Hedefini kontrol etmeni sağlar.
 common-abilities-debug-evolve = Evrim

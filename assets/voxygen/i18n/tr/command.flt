@@ -1,0 +1,344 @@
+# Açıklamalar ve Yardım
+
+command-help-template = { $usage } { $description }
+command-help-list =
+  { $client-commands }
+  { $server-commands }
+
+  Ayrıca aşağıdaki kısayolları da kullanabilirsiniz:
+  { $additional-shortcuts }
+
+## Sunucu Komutları
+
+command-adminify-desc = Bir oyuncuya geçici olarak kısıtlı bir yönetici rolü verir veya mevcut rolü kaldırır (belirtilmezse)
+command-airship-desc = Bir hava gemisi oluşturur
+command-alias-desc = Takma adınızı değiştirir
+command-area_add-desc = Yeni bir inşaat alanı ekler
+command-area_list-desc = Tüm inşaat alanlarını listeler
+command-area_remove-desc = Belirtilen inşaat alanını kaldırır
+command-aura-desc = Bir hâle (aura) oluşturur
+command-body-desc = Bedeninizi farklı bir türe değiştirir
+command-set_body_type-desc = Beden tipinizi ayarlar, Kadın veya Erkek.
+command-set_body_type-not_found = Bu geçerli bir beden tipi değil.
+  Şunlardan birini deneyin:
+  { $options }
+command-set_body_type-no_body = Hedefin bir bedeni olmadığı için beden tipi ayarlanamadı.
+command-set_body_type-not_character = Beden tipi yalnızca hedef, bir karakter olarak çevrimiçi olan bir oyuncuysa kalıcı olarak ayarlanabilir.
+command-buff-desc = Oyuncuya bir güçlendirme (buff) uygular
+command-build-desc = İnşaat modunu açar/kapatır
+command-ban-desc = Belirtilen kullanıcı adına sahip bir oyuncuyu, belirtilen süre boyunca (verilmişse) yasaklar. Mevcut bir yasağı değiştirmek için overwrite'a true geçirin.
+command-ban-ip-desc = Belirtilen kullanıcı adına sahip bir oyuncuyu, belirtilen süre boyunca (verilmişse) yasaklar. Normal yasaktan farklı olarak, bu kullanıcıyla ilişkili IP adresini de yasaklar. Mevcut bir yasağı değiştirmek için overwrite'a true geçirin.
+command-battlemode-desc = Savaş modunuzu şu şekilde ayarlar:
+  + pvp (oyuncuya karşı oyuncu)
+  + pve (oyuncuya karşı çevre).
+  Argüman olmadan çağrılırsa mevcut savaş modunu gösterir.
+command-battlemode_force-desc = Savaş modu bayrağınızı hiçbir kontrol yapmadan değiştirir
+command-campfire-desc = Bir kamp ateşi oluşturur
+command-clear_persisted_terrain-desc = Yakındaki kalıcı hale getirilmiş araziyi temizler
+command-create_location-desc = Mevcut konumda bir yer oluşturur
+command-death_effect-dest = Hedef varlığa bir ölüm anı efekti ekler
+command-debug_column-desc = Bir sütun hakkında bazı hata ayıklama bilgileri yazdırır
+command-debug_ways-desc = Bir sütunun yolları hakkında bazı hata ayıklama bilgileri yazdırır
+command-delete_location-desc = Bir yeri siler
+command-destroy_tethers-desc = Size bağlı tüm bağları yok eder
+command-disconnect_all_players-desc = Tüm oyuncuların sunucu bağlantısını keser
+command-dismount-desc = Bir şeye biniyorsanız inersiniz, ya da sizi taşıyan varlığı bırakır
+command-dropall-desc = Tüm eşyalarınızı yere bırakır
+command-dummy-desc = Bir eğitim mankeni oluşturur
+command-explosion-desc = Etrafınızdaki zemini patlatır
+command-faction-desc = Fraksiyonunuza mesaj gönderir
+command-give_item-desc = Kendinize bazı eşyalar verir. Örnek görmek veya otomatik tamamlamak için Tab tuşunu kullanın.
+command-gizmos-desc = Gizmo aboneliklerini yönetir.
+command-gizmos_range-desc = Gizmo aboneliklerinin menzilini değiştirir.
+command-goto-desc = Bir konuma ışınlanır
+command-goto-rand = Rastgele bir konuma ışınlanır
+command-group-desc = Grubunuza mesaj gönderir
+command-group_invite-desc = Bir oyuncuyu gruba katılmaya davet eder
+command-group_kick-desc = Bir oyuncuyu gruptan çıkarır
+command-group_leave-desc = Mevcut gruptan ayrılır
+command-group_promote-desc = Bir oyuncuyu grup lideri yapar
+command-health-desc = Mevcut canınızı ayarlar
+command-into_npc-desc = Kendinizi bir NPC'ye dönüştürür. Dikkatli olun!
+command-join_faction-desc = Belirtilen fraksiyona katılır/ayrılır
+command-jump-desc = Mevcut konumunuzu kaydırır
+command-kick-desc = Belirtilen kullanıcı adına sahip bir oyuncuyu sunucudan atar
+command-kill-desc = Kendinizi öldürür
+command-kill_npcs-desc = NPC'leri öldürür
+command-kit-desc = Envanterinize bir dizi eşya yerleştirir.
+command-lantern-desc = Fenerinizin gücünü ve rengini değiştirir
+command-light-desc = Işıklı bir varlık oluşturur
+command-lightning-desc = Mevcut konumunuza yıldırım düşürür
+command-location-desc = Bir yere ışınlanır
+command-make_block-desc = Konumunuzda belirli bir renkte bir blok oluşturur
+command-make_npc-desc = Konfigürasyondan yakınınızda bir varlık oluşturur.
+  Örnek görmek veya otomatik tamamlamak için Tab tuşunu kullanın.
+command-make_sprite-desc = Konumunuzda bir sprite oluşturur; sprite özelliklerini tanımlamak için bir StructureSprite'ın ron sözdizimini kullanın.
+command-make_volume-desc = Bir hacim (volume) oluşturur (deneysel)
+command-motd-desc = Sunucu açıklamasını görüntüler
+command-mount-desc = Bir varlığa biner
+command-object-desc = Bir nesne oluşturur
+command-outcome-desc = Bir sonuç (outcome) oluşturur
+command-permit_build-desc = Oyuncuya inşa edebileceği sınırlı bir alan verir
+command-players-desc = Şu anda çevrimiçi olan oyuncuları listeler
+command-poise-desc = Mevcut dengenizi (poise) ayarlar
+command-portal-desc = Bir portal oluşturur
+command-region-desc = Dünyanın bölgenizdeki herkese mesaj gönderir
+command-reload_chunks-desc = Sunucuda yüklü olan parçaları (chunk) yeniden yükler
+command-remove_lights-desc = Oyuncular tarafından oluşturulan tüm ışıkları kaldırır
+command-repair_equipment-desc = Kuşanılan tüm eşyaları onarır
+command-reset_recipes-desc = Tarif defterinizi sıfırlar
+command-respawn-desc = Yol işaretinize ışınlanır
+command-revoke_build-desc = Oyuncunun inşaat alanı iznini iptal eder
+command-revoke_build_all-desc = Oyuncunun tüm inşaat alanı izinlerini iptal eder
+command-safezone-desc = Bir güvenli bölge oluşturur
+command-say-desc = Bağırma mesafesindeki herkese mesaj gönderir
+command-scale-desc = Karakterinizi ölçeklendirir
+command-server_physics-desc = Bir hesap için sunucu yetkili fiziği ayarlar/kaldırır
+command-set_motd-desc = Sunucu açıklamasını ayarlar
+command-set-waypoint-desc = Yol işaretinizi mevcut konumunuza ayarlar.
+command-ship-desc = Bir gemi oluşturur
+command-site-desc = Bir mekâna ışınlanır
+command-skill_point-desc = Kendinize belirli bir yetenek ağacı için yetenek puanı verir
+command-skill_preset-desc = Karakterinize istediğiniz yetenekleri verir.
+command-spawn-desc = Bir test varlığı oluşturur
+command-spot-desc = Belirli bir türdeki en yakın noktayı bulur ve oraya ışınlanır.
+command-sudo-desc = Komutu başka bir varlıkmışsınız gibi çalıştırır
+command-tell-desc = Başka bir oyuncuya mesaj gönderir
+command-tether-desc = Başka bir varlığı kendinize bağlar
+command-time-desc = Günün saatini ayarlar
+command-time_scale-desc = Delta zamanının ölçeklendirmesini ayarlar
+command-tp-desc = Başka bir varlığa ışınlanır
+command-rtsim_chunk-desc = rtsim'den mevcut parça (chunk) hakkında bilgi gösterir
+command-rtsim_info-desc = Bir rtsim NPC'si hakkında bilgi gösterir
+command-rtsim_npc-desc = Belirtilen sorguyla eşleşen rtsim NPC'lerini (örn: simulated,merchant) mesafeye göre listeler
+command-rtsim_purge-desc = Bir sonraki başlangıçta rtsim verilerini temizler
+command-rtsim_tp-desc = Bir rtsim NPC'sine ışınlanır
+command-unban-desc = Belirtilen kullanıcı adının yasağını kaldırır. Bağlı bir IP yasağı varsa o da kaldırılır.
+command-unban-ip-desc = Belirtilen kullanıcı adının yalnızca IP yasağını kaldırır.
+command-version-desc = Sunucu sürümünü yazdırır
+command-weather_zone-desc = Bir hava durumu bölgesi oluşturur
+command-whitelist-desc = Kullanıcı adını beyaz listeye ekler/kaldırır
+command-wiring-desc = Bir kablolama öğesi oluşturur
+command-world-desc = Sunucudaki herkese mesaj gönderir
+command-wiki-desc = Vikiyi açar veya bir konu arar
+command-wiki-success = Wiki komutu başarılı
+command-reset_tutorial-desc = Oyun içi eğitimi başlangıç durumuna sıfırlar
+command-reset_tutorial-success = Eğitim durumu sıfırlandı.
+command-naga-desc = İlk shader işlemesinde naga kullanımını açar/kapatır (kalıcı değildir)
+# Komut: /players
+players-list-header = { $count ->
+  [1] { $count } oyuncu çevrimiçi
+    { $player_list }
+  *[other] { $count } oyuncu çevrimiçi
+    { $player_list }
+}
+## Voxygen İstemci Komutları
+
+command-clear-desc = Sohbetteki tüm mesajları temizler. Tüm sohbet sekmelerini etkiler.
+command-experimental_shader-desc = Deneysel bir shader'ı açar/kapatır.
+command-help-desc = Komutlar hakkında bilgi gösterir
+command-mute-desc = Bir oyuncunun sohbet mesajlarını susturur.
+command-unmute-desc = 'mute' komutuyla susturulan bir oyuncunun susturmasını kaldırır.
+command-waypoint-desc = Mevcut yol işaretinin konumunu gösterir
+command-preprocess-target-error = '@' sonrasında { $expected_list } bekleniyordu, { $target } bulundu
+command-preprocess-not-looking-at-valid-target = Geçerli bir hedefe bakmıyorsunuz
+command-preprocess-not-selected-valid-target = Geçerli bir hedef seçilmedi
+command-preprocess-not-valid-viewpoint-entity = Geçerli bir bakış noktası varlığından görüntülenmiyor
+command-preprocess-not-riding-valid-entity = Geçerli bir varlığa binilmiyor
+command-preprocess-not-valid-rider = Geçerli bir binici yok
+command-preprocess-no-player-entity = Oyuncu varlığı yok
+command-invalid-command-message =
+  { $invalid-command } adında bir komut bulunamadı.
+  Şunlardan birini mi kastettiniz?
+  { $most-similar-command }
+  { $commands-with-same-prefix }
+
+  Tüm komutların listesini görmek için /help yazın.
+command-mute-cannot-mute-self = Kendinizi susturamazsınız
+command-mute-success = { $player } başarıyla susturuldu
+command-mute-no-player-found = { $player } adında bir oyuncu bulunamadı
+command-mute-already-muted = { $player } zaten susturulmuş
+command-mute-no-player-specified = Bir oyuncu belirtmelisiniz
+command-unmute-cannot-unmute-self = Kendi susturmanızı kaldıramazsınız
+command-unmute-success = { $player } başarıyla susturmadan çıkarıldı
+command-unmute-no-muted-player-found = { $player } adında susturulmuş bir oyuncu bulunamadı
+command-unmute-no-player-specified = Susturmasını kaldırmak için bir oyuncu belirtmelisiniz
+command-shader-backend = Mevcut Shader Arka Ucu: { $shader-backend }
+# Yalnızca bir shader listesi döndürür
+command-experimental-shaders-list = { $shader-list }
+command-experimental-shaders-not-found = Deneysel shader bulunmuyor
+command-experimental-shaders-enabled = { $shader } etkinleştirildi
+command-experimental-shaders-disabled = { $shader } devre dışı bırakıldı
+command-experimental-shaders-not-supported = { $shader }, bu oyun sürümü tarafından desteklenmiyor
+command-experimental-shaders-not-a-shader = { $shader } deneysel bir shader değil; tam listeyi görmek için bu komutu herhangi bir argümanla kullanın.
+command-experimental-shaders-not-valid = Geçerli bir deneysel shader belirtmelisiniz; deneysel shader listesini almak için bu komutu argümansız kullanın.
+
+# Sonuçlar ve Uyarılar
+
+command-no-permission = '/{ $command_name }' komutunu kullanma izniniz yok
+command-position-unavailable = { $target } için konum alınamıyor
+command-player-role-unavailable = { $target } için yönetici rolleri alınamıyor
+command-uid-unavailable = { $target } için UID alınamıyor
+command-area-not-found = '{ $area }' adında bir alan bulunamadı
+command-player-not-found = '{ $player }' adlı oyuncu bulunamadı!
+command-player-uuid-not-found = UUID'si '{ $uuid }' olan oyuncu bulunamadı!
+command-username-uuid-unavailable = { $username } kullanıcı adı için UUID belirlenemiyor
+command-uuid-username-unavailable = { $uuid } UUID'si için kullanıcı adı belirlenemiyor
+command-no-sudo = Başkalarının kimliğine bürünmek kabalıktır
+command-entity-dead = '{ $entity }' varlığı ölü!
+command-error-write-settings = Ayarlar dosyası diske yazılamadı, ancak bellekte başarılı oldu.
+  Hata (depolama): { $error }
+  Başarı (bellek): { $message }
+command-error-while-evaluating-request = İstek doğrulanırken bir hatayla karşılaşıldı: { $error }
+command-give-inventory-full = Oyuncunun envanteri dolu. { $total } eşyanın { $given ->
+  [1] yalnızca birini
+  *[other] { $given } tanesini
+} verdim.
+command-give-inventory-success = Envantere { $total } x { $item } eklendi.
+command-invalid-item = Geçersiz eşya: { $item }
+command-invalid-block-kind = Geçersiz blok türü: { $kind }
+command-nof-entities-at-least = Varlık sayısı en az 1 olmalıdır
+command-nof-entities-less-than = Varlık sayısı 50'den az olmalıdır
+command-entity-load-failed = Varlık konfigürasyonu yüklenemedi: { $config }
+command-spawned-entities-config = Konfigürasyondan { $n } varlık oluşturuldu: { $config }
+command-invalid-sprite = Geçersiz sprite türü: { $kind }
+command-time-parse-too-large = { $n } geçersiz, 16 haneden büyük olamaz.
+command-time-parse-negative = { $n } geçersiz, negatif olamaz.
+command-time-backwards = { $t }, mevcut zamandan önce; zaman geriye gidemez.
+command-time-invalid = { $t } geçerli bir zaman değil.
+command-time-current = Şu an saat { $t }
+command-time-unknown = Zaman bilinmiyor
+command-rtsim-purge-perms = rtsim verilerini temizlemek için gerçek bir yönetici olmalısınız (geçici yönetici yeterli değil).
+command-chunk-not-loaded = { $x }, { $y } parçası yüklenmemiş
+command-chunk-out-of-bounds = { $x }, { $y } parçası harita sınırları içinde değil
+command-spawned-entity = { $id } kimliğine sahip varlık oluşturuldu
+command-spawned-dummy = Bir eğitim mankeni oluşturuldu
+command-spawned-airship = Bir hava gemisi oluşturuldu
+command-spawned-campfire = Bir kamp ateşi oluşturuldu
+command-spawned-safezone = Bir güvenli bölge oluşturuldu
+command-volume-size-incorrect = Boyut 1 ile 127 arasında olmalıdır.
+command-volume-created = Bir hacim oluşturuldu
+command-permit-build-given = Artık '{ $area }' alanında inşa etme izniniz var
+command-permit-build-granted = '{ $area }' alanında inşa etme izni verildi
+command-revoke-build-recv = '{ $area }' alanındaki inşaat izniniz iptal edildi
+command-revoke-build = '{ $area }' alanındaki inşaat izni iptal edildi
+command-revoke-build-all = Tüm inşaat izinleriniz iptal edildi.
+command-revoked-all-build = Tüm inşaat izinleri iptal edildi.
+command-no-buid-perms = İnşa etme izniniz yok.
+command-set-build-mode-off = İnşaat modu kapatıldı.
+command-set-build-mode-on-persistent = İnşaat modu açıldı. Deneysel arazi kalıcılığı etkin. Sunucu değişiklikleri kalıcı hale getirmeyi deneyecek, ancak bu garanti edilmez.
+command-set-build-mode-on-unpersistent = İnşaat modu açıldı. Bir parça (chunk) kaldırıldığında değişiklikler kalıcı olmayacak.
+command-set_motd-message-added = Sunucunun günün mesajı { $message } olarak ayarlandı
+command-set_motd-message-removed = Sunucunun günün mesajı kaldırıldı
+command-set_motd-message-not-set = Bu dilde ayarlı bir günün mesajı yok
+command-set-waypoint-result = Yol işareti ayarlandı!
+command-invalid-alignment = Geçersiz hizalanma: { $alignment }
+command-kit-not-enough-slots = Envanterde yeterli slot yok
+command-lantern-unequiped = Lütfen önce bir fener kuşanın
+command-lantern-adjusted-strength = Alev gücünü ayarladınız.
+command-lantern-adjusted-strength-color = Alev gücünü ve rengini ayarladınız.
+command-explosion-power-too-high = Patlama gücü { $power }'dan fazla olamaz
+command-explosion-power-too-low = Patlama gücü { $power }'dan fazla olmalıdır
+# Not: Burada "confirm" kelimesini çevirmeyin
+command-disconnectall-confirm = Tüm oyuncuların sunucu bağlantısını gerçekten kesmek istediğinizi onaylamak için lütfen
+  komutu ikinci argüman olarak "confirm" ile tekrar çalıştırın
+command-invalid-skill-group = { $group } bir yetenek grubu değil!
+command-unknown = Bilinmeyen komut
+command-disabled-by-settings = Komut sunucu ayarlarında devre dışı bırakılmış
+command-battlemode-intown = Savaş modunu değiştirmek için bir kasabada olmanız gerekiyor!
+command-battlemode-cooldown = Bekleme süresi aktif. { $cooldown } saniye içinde tekrar deneyin
+command-battlemode-available-modes = Kullanılabilir modlar: pvp, pve
+command-battlemode-same = Aynı savaş modu ayarlanmaya çalışıldı
+command-battlemode-updated = Yeni savaş modu: { $battlemode }
+command-buff-unknown = Bilinmeyen güçlendirme: { $buff }
+command-buff-data = '{ $buff }' güçlendirme argümanı ek veri gerektiriyor
+command-buff-body-unknown = Bilinmeyen beden özelliği: { $spec }
+command-skillpreset-load-error = Ön ayarlar yüklenirken hata oluştu
+command-skillpreset-broken = Yetenek ön ayarı bozuk
+command-skillpreset-missing = Ön ayar mevcut değil: { $preset }
+command-location-invalid = '{ $location }' yer adı geçersiz. İsimler yalnızca küçük harf ASCII ve
+  alt çizgi içerebilir
+command-location-duplicate = '{ $location }' yeri zaten mevcut, önce silmeyi düşünün
+command-location-not-found = '{ $location }' yeri mevcut değil
+command-location-created = '{ $location }' yeri oluşturuldu
+command-location-deleted = '{ $location }' yeri silindi
+command-locations-empty = Şu anda hiçbir yer mevcut değil
+command-locations-list = Mevcut yerler: { $locations }
+# Not: Bu hava durumu isimlerini çevirmeyin
+command-weather-valid-values = Geçerli değerler 'clear', 'rain', 'wind' ve 'storm'dur.
+command-scale-set = Ölçek { $scale } olarak ayarlandı
+command-repaired-items = Kuşanılan tüm eşyalar onarıldı
+command-repaired-inventory_items = Tüm eşyalar onarıldı
+command-message-group-missing = Grup sohbetini kullanıyorsunuz ama bir gruba ait değilsiniz. Sohbeti değiştirmek için /world veya
+  /region kullanın.
+command-tell-to-yourself = Kendinize /tell kullanamazsınız.
+command-transform-invalid-presence = Mevcut varoluş durumunda dönüşüm yapılamaz
+command-aura-invalid-buff-parameters = Hâle için geçersiz güçlendirme parametreleri
+command-aura-spawn = Varlığa bağlı yeni bir hâle oluşturuldu
+command-aura-spawn-new-entity = Yeni bir hâle oluşturuldu
+command-reloaded-chunks = { $reloaded } parça (chunk) yeniden yüklendi
+command-server-no-experimental-terrain-persistence = Sunucu, arazi kalıcılığı etkinleştirilmeden derlenmiş
+command-experimental-terrain-persistence-disabled = Deneysel arazi kalıcılığı devre dışı
+command-adminify-assign-higher-than-own = Birine kendi kalıcı rolünüzden daha yüksek bir geçici rol atayamazsınız.
+command-adminify-reassign-to-above = Kendi rolünüze veya daha yükseğine sahip birinin rolünü yeniden atayamazsınız.
+command-adminify-cannot-find-player = Oyuncu varlığı bulunamıyor!
+command-adminify-already-has-role = Oyuncu zaten bu role sahip!
+command-adminify-already-has-no-role = Oyuncunun zaten hiçbir rolü yok!
+command-adminify-role-downgraded = { $player } oyuncusunun rolü { $role } rolüne düşürüldü
+command-adminify-role-upgraded = { $player } oyuncusunun rolü { $role } rolüne yükseltildi
+command-adminify-removed-role = { $player } oyuncusundan rol kaldırıldı: { $role }
+command-ban-added = { $player }, şu sebeple yasaklı listesine eklendi: { $reason }
+command-ban-already-added = { $player } zaten yasaklı listesinde
+command-ban-ip-added = { $player }, hem normal yasaklı listesine hem de IP yasaklı listesine şu sebeple eklendi: { $reason }
+command-ban-ip-queued = { $player }, normal yasaklı listesine eklendi ve bir IP yasağı sıraya alındı, sebep: { $reason }
+command-faction-join = Lütfen /join_faction ile bir fraksiyona katılın
+command-group-join = Lütfen önce bir grup oluşturun
+command-group_invite-invited-to-group = { $player } gruba davet edildi.
+command-group_invite-invited-to-your-group = { $player } grubunuza davet edildi.
+command-into_npc-warning = Umarım bunu kötüye kullanmıyorsundur!
+command-kick-higher-role = Kendi rolünüzden daha yüksek role sahip oyuncuları atamazsınız.
+command-respawn-no-waypoint = Ayarlanmış bir yol işareti yok
+command-site-not-found = Mekân bulunamadı
+command-sudo-higher-role = Kendi rolünüzden daha yüksek role sahip oyuncularda sudo kullanamazsınız.
+command-sudo-no-permission-for-non-players = Oyuncu olmayanlarda sudo kullanma izniniz yok.
+command-time_scale-current = Mevcut zaman ölçeği { $scale }.
+command-time_scale-changed = Zaman ölçeği { $scale } olarak ayarlandı.
+command-unban-successful = { $player } başarıyla yasaktan çıkarıldı.
+command-unban-ip-successful = "{ $player }" kullanıcısı aracılığıyla yasaklanan IP başarıyla yasaktan çıkarıldı (bu kullanıcı yasaklı kalmaya devam edecek)
+command-unban-already-unbanned = { $player } zaten yasaklı değildi.
+command-version-current = Sunucu { $version } sürümünü çalıştırıyor
+command-whitelist-added = Beyaz listeye eklendi: { $username }
+command-whitelist-already-added = Zaten beyaz listede: { $username }!
+command-whitelist-removed = Beyaz listeden kaldırıldı: { $username }
+command-whitelist-unlisted = Beyaz listede değil: { $username }
+command-whitelist-permission-denied = Kullanıcıyı kaldırma izni reddedildi: { $username }
+command-outcome-variant_expected = Sonuç varyantı bekleniyordu
+command-outcome-expected_body_arg = Beden argümanı bekleniyordu
+command-outcome-expected_entity_arg = Varlık argümanı bekleniyordu
+command-outcome-expected_skill_group_kind = Geçerli bir ron SkillGroupKind bekleniyordu
+command-outcome-expected_frontent_specifier = Ön yüz tanımlayıcısı bekleniyordu
+command-outcome-expected_integer = Tam sayı bekleniyordu
+command-outcome-expected_sprite_kind = SpriteKind bekleniyordu
+command-outcome-invalid_outcome = { $outcome } geçerli bir sonuç değil
+command-death_effect-unknown = Bilinmeyen ölüm efekti { $effect }.
+command-spot-spot_not_found = Bu dünyada bu türden hiçbir nokta bulunamadı.
+command-spot-world_feature = Bu komutu çalıştırmak için `worldgen` özelliğinin etkinleştirilmesi gerekiyor.
+command-cannot-send-message-hidden = Gizli bir gözlemci olarak mesaj gönderemezsiniz.
+command-destroyed-tethers = Tüm bağlar yok edildi! Artık özgürsünüz
+command-destroyed-no-tethers = Hiçbir bağa bağlı değilsiniz
+command-dismounted = İnildi
+command-no-dismount = Bir şeye binmiyorsunuz ya da sizi taşıyan biri yok
+command-client-has-no-socketaddr = { $target } için soket adresi alınamıyor (mpsc bağlantısı üzerinden bağlı)
+command-parse-duration-error = Süre ayrıştırılamadı: { $error }
+command-waypoint-result = Mevcut yol işaretiniz { $waypoint } konumunda;
+command-waypoint-error = Yol işaretiniz bulunamadı.
+
+# Erişilemez/test edilemez ama tutarlılık için eklendi
+
+command-player-info-unavailable = { $target } için oyuncu bilgisi alınamıyor
+command-unimplemented-spawn-special = Özel varlıkları oluşturma özelliği henüz uygulanmadı
+command-kit-inventory-unavailable = Envanter alınamadı
+command-inventory-cant-fit-item = Eşya envantere sığmıyor
+# /disconnect_all tarafından, siz mevcut olmadığınızda yayınlanır (?)
+command-you-dont-exist = Mevcut değilsiniz, bu yüzden bu komutu kullanamazsınız
+command-entity-has-no-client = Oyuncunun bir istemci (client) bileşeni yok: { $target }
